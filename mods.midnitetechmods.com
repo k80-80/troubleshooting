@@ -83,7 +83,7 @@
 			<b>midnitetech_modlibrary ↗</b>
 		</a>
 
-		<a href="https://k80-80.github.io/ModsDirectory/"
+		<a href="https://https://directory.midnitetechmods.com/"
 		   rel="noopener" target="_blank">
 			<img src="TS_icons/LIST.png" alt="">
 			<b>Mod Requirements ↗</b>
@@ -95,7 +95,7 @@
 			<b>Mod User Guides ↗</b>
 		</a>
 
-                <a href="https://mods.midnitetechmods.com/"
+                <a href="https://status.midnitetechmods.com/"
 		   rel="noopener" target="_blank">
 			<img src="TS_icons/modrequirements.png" alt="">
 			<b>Patch Compatibility ↗</b>
